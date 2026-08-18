@@ -1,0 +1,14 @@
+{
+  "name": "readtime-estimator",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Estimate Markdown reading time from prose word count and a configurable WPM.",
+  "author": "Owen Foster",
+  "license": "MIT",
+  "scripts": {
+    "start": "node --experimental-strip-types src/cli.ts",
+    "test": "node --test --experimental-strip-types tests/*.test.ts",
+    "check": "node --experimental-strip-types --check src/cli.ts && node --experimental-strip-types --check src/readtime.ts"
+  }
+}
