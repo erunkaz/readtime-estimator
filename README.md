@@ -35,7 +35,7 @@ node --experimental-strip-types src/cli.ts post.md --json
 
 ## Caveats
 
-Word boundaries are Latin-oriented (`\p{L}` and `\p{N}` with apostrophes and hyphens). Tables and block quotes are counted as prose. The estimator does not detect language or adjust for technical density.
+Word boundaries are Latin-oriented (`\p{L}` and `\p{N}` with apostrophes and hyphens). Fenced blocks are skipped even when they contain prose-like text; inline code is counted as prose. Tables and block quotes are counted as prose. The estimator does not detect language or adjust for technical density.
 
 ## Tests
 
